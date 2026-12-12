@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "ign": "Koushik",
+    "realName": "Koushik",
+    "game": "BGMI",
+    "role": "Assaulter",
+    "rank": "Conqueror",
+    "status": "Open for trials"
+  },
+  "stats": [
+    { "value": "6.8", "label": "K/D" },
+    { "value": "742", "label": "Avg damage" },
+    { "value": "4.1", "label": "Kills / match" },
+    { "value": "1200+", "label": "Chicken dinners" }
+  ],
+  "wins": [
+    { "icon": "🥇", "title": "Desert Storm Invitational", "note": "1st place · MVP · 2026" },
+    { "icon": "🥈", "title": "College BR Cup", "note": "2nd place · 2026" },
+    { "icon": "🥇", "title": "City Clash S2", "note": "1st place · 2025" }
+  ],
+  "clips": [
+    { "title": "1v4 Clutch", "note": "Erangel final circle. Won the title.", "link": "https://youtube.com" },
+    { "title": "16 Kill Dinner", "note": "Bootcamp drop on Sanhok.", "link": "https://youtube.com" },
+    { "title": "2026 Montage", "note": "Best sprays of the year.", "link": "https://youtube.com" }
+  ],
+  "contact": [
+    { "icon": "📸", "title": "@phantom_example", "note": "Instagram" },
+    { "icon": "🎮", "title": "5123456789", "note": "BGMI ID" }
+  ],
+  "email": "phantom.bgmi@example.com"
+}
