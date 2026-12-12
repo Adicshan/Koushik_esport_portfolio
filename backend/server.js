@@ -5,18 +5,27 @@ import { fileURLToPath } from "node:url";
 import playerRoutes from "./routes/player.js";
 import contactRoutes from "./routes/contact.js";
 
+
+
 const app = express();
 const PORT = process.env.PORT || 5000;
-const CLIENT_URL = process.env.CLIENT_URL || "http://localhost:5173";
+const CLIENT_URL = "https://koushik-esport-portfolio.netlify.app" || "http://localhost:5173";
+
 
 app.use(cors({ origin: CLIENT_URL }));
 app.use(express.json({ limit: "10kb" }));
+
 
 // ---- API routes ----
 app.get("/api/health", (_req, res) => res.json({ status: "ok" }));
 app.use("/api", playerRoutes);
 app.use("/api", contactRoutes);
 app.use("/api", (_req, res) => res.status(404).json({ error: "Not found" }));
+
+
+app.get("/api/health", (_req,res)=> res.json({ status: "ok"}));
+app.use("/api", playerRoutes);
+app.use("/api", contactRoutes);
 
 // ---- Serve the built frontend (after `npm run build` in /frontend) ----
 const dist = fileURLToPath(new URL("../frontend/dist", import.meta.url));
@@ -33,3 +42,6 @@ app.use((err, _req, res, _next) => {
 });
 
 app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+
+
+app.listen(PORT, ()=> console.log(`API RUNNING:${PORT}`));
